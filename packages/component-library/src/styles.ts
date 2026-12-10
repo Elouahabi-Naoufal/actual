@@ -21,9 +21,9 @@ const shadowSheet = {
 export const styles: CSSProperties = {
   incomeHeaderHeight: 70,
   // oxlint-disable-next-line actual/no-color-literals
-  cardShadow: '0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24)',
+  cardShadow: '0 18px 40px -24px rgba(15,23,42,0.28), 0 2px 10px -4px rgba(15,23,42,0.08)',
   monthRightPadding: 5,
-  menuBorderRadius: 4,
+  menuBorderRadius: 12,
   mobileMinHeight: MOBILE_MIN_HEIGHT,
   mobileMenuItem: {
     fontSize: 17,

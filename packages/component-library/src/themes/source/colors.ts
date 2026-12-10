@@ -2,9 +2,9 @@ import type { TokenDefinition } from './types';
 
 export const colors = {
   accent: {
-    light: 'purple500',
-    dark: 'purple400',
-    midnight: 'purple400',
+    light: 'brand500',
+    dark: 'brand400',
+    midnight: 'brand400',
     description:
       'The one color a theme sets to restyle primary buttons, links, focus rings and selection.',
   },
@@ -34,7 +34,7 @@ export const colors = {
   },
 
   backgroundPage: {
-    light: 'navy100',
+    light: 'brand50',
     dark: 'gray900',
     midnight: 'gray600',
     description: 'The page behind cards and tables.',
@@ -52,7 +52,7 @@ export const colors = {
     description: 'Menus, tooltips, modals and buttons.',
   },
   backgroundHover: {
-    light: 'navy50',
+    light: 'brand100',
     dark: 'navy700',
     midnight: 'gray500',
     description: 'A hovered row on a content surface.',
@@ -62,7 +62,7 @@ export const colors = {
     description: 'A selected row on a content surface.',
   },
   border: {
-    light: 'navy100',
+    light: 'navy150',
     dark: 'navy600',
     midnight: 'gray600',
     description: 'Lines between rows and around menus and tooltips.',
@@ -75,7 +75,7 @@ export const colors = {
       'Stronger lines, such as button and input outlines and dividers.',
   },
   text: {
-    light: { raw: '#272630' },
+    light: { raw: '#0f172a' },
     dark: 'navy150',
     midnight: 'gray100',
     description: 'Primary text.',
@@ -122,19 +122,19 @@ export const colors = {
 
   pageBackground: { all: { ref: 'backgroundPage' } },
   pageBackgroundTopLeft: {
-    light: 'navy100',
+    light: 'brand50',
     dark: 'navy800',
     midnight: 'gray800',
   },
   pageBackgroundBottomRight: {
-    light: 'blue150',
+    light: 'brand100',
     dark: 'gray700',
     midnight: 'gray700',
   },
   pageBackgroundLineTop: {
-    light: 'white',
-    dark: 'purple400',
-    midnight: 'purple300',
+    light: 'brand300',
+    dark: 'brand400',
+    midnight: 'brand300',
   },
   pageBackgroundLineMid: {
     light: 'navy100',
@@ -142,7 +142,7 @@ export const colors = {
     midnight: 'gray900',
   },
   pageBackgroundLineBottom: {
-    light: 'blue150',
+    light: 'brand150',
     dark: 'navy150',
     midnight: 'gray150',
   },
@@ -155,7 +155,7 @@ export const colors = {
   pageTextLinkLight: { all: { ref: 'accentText' } },
 
   cardBackground: { all: { ref: 'background' } },
-  cardBorder: { all: { ref: 'accentBorder' } },
+  cardBorder: { all: { ref: 'border' } },
   cardShadow: { light: 'navy700', dark: 'navy700', midnight: 'gray900' },
 
   tableBackground: { all: { ref: 'background' } },

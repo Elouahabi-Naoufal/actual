@@ -18,6 +18,44 @@ export function Background() {
         backgroundColor: theme.pageBackground,
       }}
     >
+      <div
+        aria-hidden
+        style={{
+          position: 'absolute',
+          inset: 0,
+          overflow: 'hidden',
+          pointerEvents: 'none',
+        }}
+      >
+        <div
+          style={{
+            position: 'absolute',
+            width: '52vw',
+            height: '52vw',
+            left: '-14vw',
+            top: '-18vw',
+            borderRadius: '50%',
+            // oxlint-disable-next-line actual/no-color-literals
+            background:
+              'radial-gradient(circle, rgba(37, 99, 235, 0.20) 0%, rgba(37, 99, 235, 0) 68%)',
+            filter: 'blur(10px)',
+          }}
+        />
+        <div
+          style={{
+            position: 'absolute',
+            width: '46vw',
+            height: '46vw',
+            right: '-12vw',
+            bottom: '-16vw',
+            borderRadius: '50%',
+            // oxlint-disable-next-line actual/no-color-literals
+            background:
+              'radial-gradient(circle, rgba(14, 165, 233, 0.16) 0%, rgba(14, 165, 233, 0) 68%)',
+            filter: 'blur(10px)',
+          }}
+        />
+      </div>
       <svg
         viewBox="0 0 642 535"
         fill="none"

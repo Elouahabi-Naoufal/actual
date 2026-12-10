@@ -16,17 +16,18 @@ export const Card = forwardRef<HTMLDivElement, CardProps>(
           marginTop: 15,
           marginLeft: 5,
           marginRight: 5,
-          borderRadius: 6,
+          borderRadius: 16,
           backgroundColor: theme.cardBackground,
-          borderColor: theme.cardBorder,
+          border: '1px solid ' + theme.cardBorder,
           // oxlint-disable-next-line actual/no-color-literals
-          boxShadow: '0 1px 2px #9594A8',
+          boxShadow:
+            '0 18px 40px -24px rgba(15, 23, 42, 0.28), 0 2px 10px -4px rgba(15, 23, 42, 0.08)',
           ...props.style,
         }}
       >
         <View
           style={{
-            borderRadius: 6,
+            borderRadius: 16,
             overflow: 'hidden',
           }}
         >

@@ -36,6 +36,20 @@ export const palette = {
   blue800: '#0b5fa3',
   blue900: '#034388',
 
+  // Brand blue scale. Vivid, modern blue used for the accent, focus rings,
+  // selections and the page wash.
+  brand50: '#eff6ff',
+  brand100: '#dbeafe',
+  brand150: '#bfdbfe',
+  brand200: '#93c5fd',
+  brand300: '#60a5fa',
+  brand400: '#3b82f6',
+  brand500: '#2563eb',
+  brand600: '#1d4ed8',
+  brand700: '#1e40af',
+  brand800: '#1e3a8a',
+  brand900: '#172554',
+
   green50: '#fafffd',
   green100: '#effcf6',
   green150: '#c6f7e2',
@@ -87,9 +101,9 @@ export const palette = {
 
   white: '#ffffff',
   black: '#000000',
-  hover: '#fafafa',
-  border: '#e8ecf0',
-  selected: '#b3d9ff',
+  hover: '#f8fafc',
+  border: '#e2e8f0',
+  selected: '#dbeafe',
 
   chartQual1: '#45b29d',
   chartQual2: '#efc94c',

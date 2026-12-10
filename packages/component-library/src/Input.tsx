@@ -24,8 +24,8 @@ export const baseInputStyle = {
   backgroundColor: theme.tableBackground,
   color: theme.formInputText,
   margin: 0,
-  padding: 5,
-  borderRadius: 4,
+  padding: 8,
+  borderRadius: 10,
   border: '1px solid ' + theme.formInputBorder,
 };
 
@@ -81,7 +81,7 @@ const buildInputClassName = (
     flexShrink: 0,
     '&[data-focused]': {
       border: '1px solid ' + theme.formInputBorderSelected,
-      boxShadow: '0 1px 1px ' + theme.formInputShadowSelected,
+      boxShadow: '0 0 0 4px ' + theme.accentSubtle,
     },
     '&[data-disabled]': {
       color: theme.formInputTextPlaceholder,

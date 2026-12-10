@@ -98,7 +98,7 @@ const _getPadding = (variant: ButtonVariant): string => {
     case 'bare':
       return '5px';
     default:
-      return '5px 10px';
+      return '7px 14px';
   }
 };
 
@@ -222,12 +222,20 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(
           margin: 0,
           overflow: 'hidden',
           display: 'flex',
-          borderRadius: 4,
+          borderRadius: 10,
           backgroundColor: backgroundColor[variantWithDisabled],
           border: _getBorder(variant, variantWithDisabled),
           color: textColor[variantWithDisabled],
-          transition: 'box-shadow .25s',
+          fontWeight: 500,
+          letterSpacing: '0.01em',
+          transition:
+            'background-color .18s ease, box-shadow .18s ease, transform .18s ease, color .18s ease',
           WebkitAppRegion: 'no-drag',
+          ...(variant === 'primary'
+            ? {
+                boxShadow: `0 6px 16px -6px ${theme.buttonPrimaryShadow}`,
+              }
+            : {}),
           ...styles.smallText,
           ...sizeOverrides,
           '&[data-hovered]': _getHoveredStyles(variant),

@@ -1,8 +1,10 @@
 // @ts-strict-ignore
 import React, { useEffect, useState } from 'react';
+import type { ReactNode } from 'react';
 import { useLocation } from 'react-router';
 
-import { theme } from '@actual-app/components/theme';
+import { SvgLogo } from '@actual-app/components/icons/logo';
+import { View } from '@actual-app/components/view';
 import { send } from '@actual-app/core/platform/client/connection';
 import * as Platform from '@actual-app/core/shared/platform';
 import type { Handlers } from '@actual-app/core/types/handlers';
@@ -147,13 +149,63 @@ export function Title({ text }: TitleProps) {
   return (
     <h1
       style={{
-        fontSize: 40,
-        fontWeight: 700,
-        color: theme.pageTextPositive,
-        marginBottom: 20,
+        fontSize: 30,
+        fontWeight: 750,
+        letterSpacing: '-0.03em',
+        lineHeight: 1.15,
+        margin: '0 0 16px',
+        // oxlint-disable-next-line actual/no-color-literals
+        backgroundImage:
+          'linear-gradient(120deg, #1e3a8a 0%, #2563eb 52%, #0ea5e9 100%)',
+        WebkitBackgroundClip: 'text',
+        backgroundClip: 'text',
+        WebkitTextFillColor: 'transparent',
+        color: 'transparent',
       }}
     >
       {text}
     </h1>
+  );
+}
+
+export function AuthCard({ children }: { children: ReactNode }) {
+  return (
+    <View
+      style={{
+        width: '100%',
+        maxWidth: 480,
+        padding: 36,
+        // oxlint-disable-next-line actual/no-color-literals
+        background: 'rgba(255, 255, 255, 0.82)',
+        backdropFilter: 'blur(24px)',
+        WebkitBackdropFilter: 'blur(24px)',
+        // oxlint-disable-next-line actual/no-color-literals
+        border: '1px solid rgba(255, 255, 255, 0.9)',
+        borderRadius: 28,
+        // oxlint-disable-next-line actual/no-color-literals
+        boxShadow:
+          '0 40px 90px -34px rgba(30, 64, 175, 0.35), 0 12px 32px -18px rgba(15, 23, 42, 0.18)',
+      }}
+    >
+      <View style={{ marginBottom: 18 }}>
+        <View
+          style={{
+            width: 50,
+            height: 50,
+            borderRadius: 16,
+            alignItems: 'center',
+            justifyContent: 'center',
+            // oxlint-disable-next-line actual/no-color-literals
+            backgroundImage:
+              'linear-gradient(140deg, #60a5fa 0%, #2563eb 55%, #1d4ed8 100%)',
+            // oxlint-disable-next-line actual/no-color-literals
+            boxShadow: '0 14px 30px -10px rgba(37, 99, 235, 0.7)',
+          }}
+        >
+          <SvgLogo width={25} height={25} style={{ color: '#ffffff' }} />
+        </View>
+      </View>
+      {children}
+    </View>
   );
 }

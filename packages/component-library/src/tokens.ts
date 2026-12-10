@@ -48,8 +48,8 @@ export const spacing: Record<SpacingSize, number> = {
 type RadiusSize = 'sm' | 'sheet' | 'pill';
 
 export const radius: Record<RadiusSize, number> = {
-  sm: 4,
-  sheet: 18,
+  sm: 8,
+  sheet: 20,
   pill: 999,
 };
 

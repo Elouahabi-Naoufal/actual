@@ -5,7 +5,7 @@
 :root {
   --color-sidebarRedesignBackground: var(--palette-white);
   --color-sidebarRedesignItemText: var(--palette-navy800);
-  --color-sidebarRedesignItemBackgroundHover: var(--palette-navy100);
+  --color-sidebarRedesignItemBackgroundHover: var(--palette-brand50);
   --color-sidebarRedesignItemAccentSelected: var(--color-accentBorder);
   --color-sidebarRedesignItemTextSelected: var(--color-accentSubtleText);
   --color-sidebarRedesignItemBackgroundSelected: var(--color-accentSubtle);
@@ -13,13 +13,18 @@
   --color-sidebarRedesignHeaderText: var(--palette-gray700);
   --color-sidebarRedesignTextSubdued: var(--palette-navy600);
   --color-sidebarRedesignTextMuted: var(--palette-navy400);
-  --color-sidebarRedesignRightBorder: var(--palette-border);
+  --color-sidebarRedesignRightBorder: var(--palette-brand100);
 }
 
 /* Derived tokens are redeclared because var() references in custom
    properties resolve where the property is declared. */
 .sidebar-redesign {
-  border-right: 2px solid var(--color-sidebarRedesignRightBorder);
+  border-right: 1px solid var(--color-sidebarRedesignRightBorder);
+  background-image: linear-gradient(
+    180deg,
+    rgba(239, 246, 255, 0.85) 0%,
+    rgba(255, 255, 255, 0) 46%
+  );
   --color-sidebarBackground: var(--color-sidebarRedesignBackground);
   --color-sidebarItemText: var(--color-sidebarRedesignItemText);
   --color-sidebarItemBackgroundHover: var(

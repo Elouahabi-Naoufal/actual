@@ -27,7 +27,7 @@ import { useNavigate } from '#hooks/useNavigate';
 import { useDispatch } from '#redux';
 import { loggedIn } from '#users/usersSlice';
 
-import { Title, useBootstrapped } from './common';
+import { AuthCard, Title, useBootstrapped } from './common';
 import { OpenIdForm } from './OpenIdForm';
 
 function PasswordLogin({ setError, dispatch }) {
@@ -374,7 +374,7 @@ export function Login() {
   }
 
   return (
-    <View style={{ maxWidth: 450, marginTop: -30, color: theme.pageText }}>
+    <AuthCard>
       <Title text={t('Sign in to this Actual instance')} />
 
       {loginMethods?.length > 1 && (
@@ -462,6 +462,6 @@ export function Login() {
           {getErrorMessage(error)}
         </Text>
       )}
-    </View>
+    </AuthCard>
   );
 }

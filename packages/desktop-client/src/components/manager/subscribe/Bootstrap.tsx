@@ -6,7 +6,6 @@ import { Button } from '@actual-app/components/button';
 import { Paragraph } from '@actual-app/components/paragraph';
 import { Text } from '@actual-app/components/text';
 import { theme } from '@actual-app/components/theme';
-import { View } from '@actual-app/components/view';
 import { send } from '@actual-app/core/platform/client/connection';
 
 import { createBudget } from '#budgetfiles/budgetfilesSlice';
@@ -15,7 +14,7 @@ import { useRefreshLoginMethods } from '#components/ServerContext';
 import { useNavigate } from '#hooks/useNavigate';
 import { useDispatch } from '#redux';
 
-import { Title, useBootstrapped } from './common';
+import { AuthCard, Title, useBootstrapped } from './common';
 import { ConfirmPasswordForm } from './ConfirmPasswordForm';
 
 export function Bootstrap() {
@@ -67,7 +66,7 @@ export function Bootstrap() {
   }
 
   return (
-    <View style={{ maxWidth: 450 }}>
+    <AuthCard>
       <Title text={t('Welcome to Actual!')} />
       <Paragraph style={{ fontSize: 16, color: theme.pageTextDark }}>
         <Trans>
@@ -117,6 +116,6 @@ export function Bootstrap() {
         onSetPassword={onSetPassword}
         onError={setError}
       />
-    </View>
+    </AuthCard>
   );
 }
